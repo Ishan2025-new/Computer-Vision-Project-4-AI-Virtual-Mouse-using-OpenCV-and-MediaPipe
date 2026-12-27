@@ -1,4 +1,4 @@
-# AI Virtual Mouse using OpenCV
+# AI Virtual Mouse using OpenCV and MediaPipe
 
 Control the mouse pointer with your hand in front of your computer's webcam. The project uses OpenCV to read webcam frames, MediaPipe Hands to locate hand landmarks, and PyAutoGUI to move and click the system pointer.
 
